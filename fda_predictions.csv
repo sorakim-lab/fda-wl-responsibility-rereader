@@ -1,0 +1,161 @@
+CaseID,ViolationID,CFR,ResponsibilitySubject,ViolationText,predicted_label,prob_Firm,prob_Individual,prob_System,confidence
+WL2016-01,V1,211.42(c)(10)(iv)),Firm,environmental monitoring system,System,0.2669079412332903,0.22065030642358405,0.5124417523431257,0.5124417523431257
+WL2016-01,V2,211.113(b),Firm,written procedures,Firm,0.5192459827582524,0.2584773483202744,0.22227666892147316,0.5192459827582524
+WL2016-02,V1,211.194(a)(4),Firm,laboratory records incomplete,Individual,0.3269058830811606,0.3466670766512117,0.3264270402676277,0.3466670766512117
+WL2016-02,V2,211.192,Firm,investigation of discrepancies,Firm,0.4305063891502974,0.2653802153520564,0.3041133954976461,0.4305063891502974
+WL2016-03,V1,211.192,Firm,OOS investigation failure,Firm,0.4497284639844857,0.24600889959638392,0.30426263641913054,0.4497284639844857
+WL2016-03,V2,211.194(a),Firm,incomplete lab data,System,0.24036588376408632,0.2416826740852289,0.5179514421506848,0.5179514421506848
+WL2016-03,V3,211.22(d),Firm,QC procedure oversight,Individual,0.32755449147514054,0.41043525493770855,0.2620102535871509,0.41043525493770855
+WL2016-03,V4,211.110(a),Firm,process validation,System,0.307637411148119,0.2780028751603149,0.41435971369156616,0.41435971369156616
+WL2016-03,V5,211.110(c),QualityControlUnit,in-process testing,System,0.2653474235472165,0.32654354630875837,0.408109030144025,0.408109030144025
+WL2016-03,V6,211.68(b),Firm,computer system access,System,0.22505433728402574,0.2122425413679564,0.5627031213480179,0.5627031213480179
+WL2016-04,V1,211.22(d),Firm,quality unit responsibility / CAPA investigation failure,Firm,0.5216881028604099,0.2238849260900212,0.2544269710495689,0.5216881028604099
+WL2016-04,V2,211.68(a),Firm,equipment qualification and calibration deficiency,System,0.2202678042573705,0.20907669292489522,0.5706555028177343,0.5706555028177343
+WL2016-05,V1,211.84(d)(2),Firm,component identity and quality testing deficiency,Firm,0.37866988991247197,0.3486800099993169,0.27265010008821106,0.37866988991247197
+WL2016-05,V2,211.100(a),Firm,inadequate process validation and production control procedures,Firm,0.5579593448443889,0.18302972700493092,0.2590109281506801,0.5579593448443889
+WL2016-05,V3,211.192,Firm,failure to investigate discrepancies and complaints,Firm,0.550160804004772,0.21409296607474204,0.23574622992048597,0.550160804004772
+WL2017-01,V1,211.100(a),Firm,inadequate production and process control procedures / lack of process validation,Firm,0.5649465825831562,0.17052594414937985,0.26452747326746395,0.5649465825831562
+WL2017-01,V2,211.160(b),Firm,inadequate laboratory controls and method validation,Firm,0.42226197845578595,0.25541462530763265,0.3223233962365815,0.42226197845578595
+WL2017-01,V3,211.67(b),Firm,inadequate equipment cleaning procedures / lack of cleaning validation,Firm,0.4397184047564713,0.24870365198270372,0.3115779432608249,0.4397184047564713
+WL2017-01,V4,211.166(a),Firm,inadequate stability testing program,Firm,0.5465206834595686,0.21935324558233063,0.23412607095810078,0.5465206834595686
+WL2017-02,V1,"211.84(d)(1),(2)",Firm,component identity and quality testing deficiency (glycerin / DEG-EG risk),Firm,0.37866988991247197,0.3486800099993169,0.27265010008821106,0.37866988991247197
+WL2017-02,V2,211.100(a),Firm,lack of process validation and inadequate production/process control procedures,Firm,0.5649465825831562,0.17052594414937985,0.26452747326746395,0.5649465825831562
+WL2017-03,V1,211.113(b),Firm,inadequate aseptic processing control and sterilization validation,Firm,0.5056161448731471,0.19498119938872732,0.29940265573812547,0.5056161448731471
+WL2017-03,V2,211.192,Firm,failure to thoroughly investigate product defects and complaint,Firm,0.550160804004772,0.21409296607474204,0.23574622992048597,0.550160804004772
+WL2017-03,V3,211.42(c)(10)(iv),Firm,inadequate environmental monitoring system in aseptic processing area,System,0.2807526265799442,0.2057370074687453,0.5135103659513105,0.5135103659513105
+WL2017-04,V1,211.192,Firm,failure to adequately investigate OOS assay results,Firm,0.4505524726484286,0.312534211589012,0.23691331576255942,0.4505524726484286
+WL2017-04,V2,211.22(d),Firm,failure to follow quality control unit procedures for document control,Firm,0.5432624981633205,0.22245933550810704,0.23427816632857243,0.5432624981633205
+WL2017-05,V1,"211.84(d)(1),(2)",Firm,failure to verify identity and quality of incoming components / reliance on unverified supplier COA,Firm,0.5396433520103007,0.2272214601607409,0.23313518782895845,0.5396433520103007
+WL2017-05,V2,211.22(a),Firm,inadequate quality control unit authority and batch release oversight,Firm,0.5635963297330197,0.21007081931966895,0.22633285094731145,0.5635963297330197
+WL2017-05,V3,211.63,Firm,equipment design deficiencies (dead-leg piping in system),System,0.15719925146247746,0.1960500576190176,0.6467506909185049,0.6467506909185049
+WL2017-05,V4,211.46(b),Firm,"lack of air handling and environmental control (temperature, humidity, air cleanliness)",Firm,0.5037647205976917,0.2159521151562831,0.28028316424602523,0.5037647205976917
+WL2018-01,V1,211.113(b),Firm,inadequate aseptic processing practices and sterilization validation,Firm,0.485915606285671,0.2002687021095623,0.3138156916047667,0.485915606285671
+WL2018-01,V2,211.42(c)(10),Firm,inadequate environmental monitoring and contamination control in aseptic areas,System,0.37241965217704764,0.21742763937192683,0.41015270845102547,0.41015270845102547
+WL2018-01,V3,211.166(a),Firm,inadequate stability testing program and stability-indicating methods,Firm,0.5465206834595686,0.21935324558233063,0.23412607095810078,0.5465206834595686
+WL2018-02,V1,211.100(a),Firm,inadequate production and process controls including water system control and process validation,System,0.3224423495326841,0.18896184792301232,0.4885958025443037,0.4885958025443037
+WL2018-02,V2,211.160(b),Firm,inadequate laboratory controls and method validation,Firm,0.42226197845578595,0.25541462530763265,0.3223233962365815,0.42226197845578595
+WL2018-02,V3,211.192,Firm,failure to adequately investigate nonconforming products and complaints,Firm,0.550160804004772,0.21409296607474204,0.23574622992048597,0.550160804004772
+WL2018-02,V4,211.22(d),Firm,failure to follow quality control unit procedures and change control requirements,Firm,0.5822347261987515,0.2115977005778791,0.20616757322336926,0.5822347261987515
+WL2018-02,V5,211.194(a),Firm,incomplete laboratory data and unjustified aborted or deleted HPLC analyses,System,0.2591157145351435,0.27194418503429846,0.4689401004305579,0.4689401004305579
+WL2018-03,V1,211.67(b),Firm,inadequate equipment cleaning and maintenance procedures,Firm,0.38521234363150547,0.23341222499991593,0.38137543136857854,0.38521234363150547
+WL2018-03,V2,211.166(a),Firm,inadequate stability program,Firm,0.5663664568290071,0.19981384661197732,0.23381969655901558,0.5663664568290071
+WL2018-03,V3,211.42(c),Firm,inadequate material segregation and facility control,Firm,0.5056161448731471,0.19498119938872732,0.29940265573812547,0.5056161448731471
+WL2018-03,V4,211.100(b),Firm,inadequate documentation of manufacturing operations,Firm,0.460791809291977,0.19747935265846678,0.34172883804955617,0.460791809291977
+WL2018-04,V1,211.165(a),Firm,failure to perform finished product release testing,Firm,0.44322850298702515,0.2984754998977839,0.2582959971151911,0.44322850298702515
+WL2018-04,V2,211.166(a),Firm,failure to follow stability testing program,Firm,0.5032325219777296,0.2729343987013632,0.22383307932090718,0.5032325219777296
+WL2018-04,V3,211.188,Firm,incomplete batch production and control records,Firm,0.451446216057316,0.28225972071757766,0.2662940632251064,0.451446216057316
+WL2018-05,V1,211.22(a); 211.22(d),Firm,inadequate quality unit oversight and procedures,Firm,0.597609277105519,0.1912026067539845,0.21118811614049646,0.597609277105519
+WL2019-01,V1,211.165(e),Firm,inadequate analytical method validation and impurity detection,Firm,0.485915606285671,0.2002687021095623,0.3138156916047667,0.485915606285671
+WL2019-01,V2,211.192,Firm,failure to adequately investigate manufacturing deviations and foreign particles,Firm,0.5127026084172573,0.2155951804760834,0.2717022111066592,0.5127026084172573
+WL2019-01,V3,211.68(b),Firm,inadequate computer system access and data controls,System,0.2702830342035266,0.16166148727164098,0.5680554785248324,0.5680554785248324
+WL2019-02,V1,211.42(c)(10)(iv),Firm,inadequate environmental and personnel monitoring in aseptic processing areas,System,0.3152974587873688,0.2988080025226399,0.38589453868999135,0.38589453868999135
+WL2019-02,V2,211.160(b),Firm,inadequate laboratory controls and falsified sterility testing data,System,0.3321798616791339,0.2495935921243638,0.41822654619650224,0.41822654619650224
+WL2019-02,V3,211.28(a),Firm,inadequate aseptic gowning practices,Firm,0.485915606285671,0.2002687021095623,0.3138156916047667,0.485915606285671
+WL2019-02,V4,211.113(b),Firm,inadequate media fill program and aseptic process validation,Firm,0.5032554089110295,0.19489001177453996,0.30185457931443055,0.5032554089110295
+WL2019-02,V5,211.63,Firm,inadequate equipment design and maintenance in aseptic processing lines,System,0.25720449471526047,0.20863431061011475,0.5341611946746248,0.5341611946746248
+WL2019-03,V1,211.67(a),Firm,inadequate equipment cleaning and cross-contamination control,System,0.34516522171284714,0.2325635436078637,0.4222712346792892,0.4222712346792892
+WL2019-03,V2,211.192,Firm,failure to adequately investigate HEPA filter failures and potential product impact,Firm,0.550160804004772,0.21409296607474204,0.23574622992048597,0.550160804004772
+WL2019-03,V3,211.113(b),Firm,inadequate smoke studies and aseptic process airflow evaluation,Firm,0.3998576844573862,0.21299528677669208,0.38714702876592166,0.3998576844573862
+WL2019-04,V1,211.165(e),Firm,failure to establish suitability of sterility and in-process bioburden test methods,Firm,0.5103183939570411,0.20582345489683815,0.2838581511461206,0.5103183939570411
+WL2019-04,V2,211.42(c)(10)(iv),Firm,inadequate environmental and personnel monitoring in aseptic processing areas,System,0.3152974587873688,0.2988080025226399,0.38589453868999135,0.38589453868999135
+WL2019-04,V3,211.25(a),Firm,inadequate personnel training and training documentation across CGMP functions,Firm,0.37402708398860457,0.33358332503169275,0.2923895909797026,0.37402708398860457
+WL2019-05,V1,211.192,Firm,failure to adequately investigate dissolution OOS results and implement effective CAPA,Firm,0.4505524726484286,0.312534211589012,0.23691331576255942,0.4505524726484286
+WL2019-05,V2,211.68(b),Firm,inadequate computer system controls and data integrity safeguards for laboratory data,System,0.2374109730453684,0.19495759131506357,0.567631435639568,0.567631435639568
+WL2020-01,V1,211.100(a),Firm,inadequate process validation and process control for tablet manufacturing,System,0.37161552597223024,0.2084314437296018,0.419953030298168,0.419953030298168
+WL2020-01,V2,211.192,Firm,failure to adequately investigate OOS assay results and inappropriate product specifications,Firm,0.4505524726484286,0.312534211589012,0.23691331576255942,0.4505524726484286
+WL2020-01,V3,211.166(a),Firm,inadequate stability program and failure to generate timely long-term stability data,Firm,0.577671939593429,0.1595063463522634,0.2628217140543077,0.577671939593429
+WL2020-01,V4,211.22,Firm,"inadequate quality unit oversight of supplier qualification, manufacturing operations, complaints, and laboratory data controls",Firm,0.46631181543385075,0.18819128667898097,0.34549689788716814,0.46631181543385075
+WL2020-02,V1,211.67(b),Firm,inadequate equipment cleaning procedures and cross-contamination control,Firm,0.4219455796323308,0.2148226758979574,0.3632317444697119,0.4219455796323308
+WL2020-02,V2,211.100(a),Firm,inadequate process validation and process control for capsule manufacturing,System,0.37161552597223024,0.2084314437296018,0.419953030298168,0.419953030298168
+WL2020-02,V3,211.22(d),Firm,failure of quality unit to establish and enforce adequate procedures and oversight,Firm,0.6465816988127555,0.17162679130265124,0.18179150988459325,0.6465816988127555
+WL2020-03,V1,211.165(a),Firm,failure to perform finished drug product testing for identity and strength prior to batch release,Firm,0.3983097175351181,0.34740027222719194,0.25429001023768993,0.3983097175351181
+WL2020-03,V2,211.84(d)(1),Firm,failure to perform identity testing for incoming active pharmaceutical ingredient components,Firm,0.36857962385878656,0.35092539795803496,0.2804949781831785,0.36857962385878656
+WL2020-03,V3,211.166(a),Firm,inadequate stability testing program and lack of active ingredient assay testing during stability studies,Firm,0.5342232014886131,0.22759198793706809,0.2381848105743188,0.5342232014886131
+WL2020-04,V1,211.160(b),Firm,inadequate laboratory controls and finished product specifications for active ingredients,Firm,0.37440134900649374,0.26494900782439834,0.36064964316910786,0.37440134900649374
+WL2020-04,V2,211.166(a),Firm,inadequate stability testing program and lack of quantitative assay data to support shelf life,Firm,0.5648078115263299,0.1914058058389541,0.24378638263471605,0.5648078115263299
+WL2020-04,V3,211.84(d)(2),Firm,"failure to test incoming components for identity, impurities, purity, strength, and quality",Firm,0.47972404715192773,0.25823476224309627,0.2620411906049759,0.47972404715192773
+WL2020-05,V1,211.165(a),Firm,failure to perform finished product identity and potency testing prior to batch release,Firm,0.41493203257315125,0.35434594969398564,0.23072201773286316,0.41493203257315125
+WL2020-05,V2,"211.84(d)(1),(2)",Firm,failure to perform incoming component identity testing and qualify supplier COA reliability,Firm,0.3837784900106545,0.36014222551561853,0.25607928447372696,0.3837784900106545
+WL2020-05,V3,211.166(a),Firm,inadequate stability testing program to support labeled shelf life,Firm,0.5523387512903617,0.23300551320492477,0.21465573550471345,0.5523387512903617
+WL2021-01,V1,211.22,Firm,"inadequate quality unit oversight of batch release, investigations, change control, stability, and annual product review",Firm,0.5979151663161958,0.18892800635621926,0.2131568273275849,0.5979151663161958
+WL2021-01,V2,211.100(a),Firm,inadequate process validation and equipment qualification for drug product manufacturing,System,0.28258977595796475,0.18324369280683092,0.5341665312352043,0.5341665312352043
+WL2021-01,V3,211.67(b),Firm,"inadequate equipment cleaning validation, cleaning documentation, and purified water system sanitization",System,0.2438562850753671,0.2480092952722685,0.5081344196523644,0.5081344196523644
+WL2021-01,V4,211.160(a),Firm,failure to document and investigate purified water system monitoring and OOS results,System,0.3108268412400468,0.2694854639829093,0.4196876947770439,0.4196876947770439
+WL2021-02,V1,211.22,Firm,"inadequate quality unit oversight of release testing, investigations, change control, stability, and annual product review",Firm,0.5874305152200877,0.18954739552255961,0.2230220892573526,0.5874305152200877
+WL2021-02,V2,211.100(a),Firm,inadequate process validation and equipment qualification for OTC drug product manufacturing,System,0.28258977595796475,0.18324369280683092,0.5341665312352043,0.5341665312352043
+WL2021-02,V3,"211.67(a),(b)",Firm,"inadequate equipment cleaning, cleaning validation, and water system sanitization control",System,0.267882252500106,0.23604166941090568,0.4960760780889883,0.4960760780889883
+WL2021-02,V4,211.68(b),Firm,inadequate computerized system controls and data integrity safeguards for manufacturing records,System,0.27016798898945016,0.18433130902177933,0.5455007019887705,0.5455007019887705
+WL2021-03,V1,211.100(a),Firm,inadequate process validation and lack of ongoing process monitoring for OTC drug products,Firm,0.4015570178124836,0.20482494851069113,0.39361803367682524,0.4015570178124836
+WL2021-03,V2,211.67(b),Firm,inadequate cleaning validation and cleaning procedures for non-dedicated manufacturing equipment,System,0.34835556862552314,0.27179828891838587,0.37984614245609105,0.37984614245609105
+WL2021-03,V3,211.165(a),Firm,release of drug products prior to completion and review of final quality control testing,Firm,0.4904414872635378,0.24432511723317513,0.26523339550328706,0.4904414872635378
+WL2021-03,V4,211.22,Firm,"inadequate quality unit procedures and oversight of training, investigations, complaints, and contract laboratory controls",Firm,0.5992263039969365,0.18531784611083646,0.2154558498922271,0.5992263039969365
+WL2021-04,V1,211.160(b),Firm,inadequate laboratory controls and use of unvalidated noncompendial test methods for finished product release testing,Firm,0.3917732808392056,0.25542893025118285,0.35279778890961155,0.3917732808392056
+WL2021-04,V2,211.192,Firm,failure to adequately investigate OOS potency results and inappropriate retesting to justify batch release,Firm,0.44234815153129886,0.3434340712536498,0.21421777721505136,0.44234815153129886
+WL2021-05,V1,211.160(b),Firm,inadequate water system monitoring and microbiological control for non-sterile drug manufacturing,System,0.2998550878183881,0.17691619597020083,0.5232287162114111,0.5232287162114111
+WL2021-05,V2,211.67(b),Firm,inadequate equipment maintenance and water system leak control affecting product quality,System,0.3083367623500502,0.15677606932383129,0.5348871683261186,0.5348871683261186
+WL2021-05,V3,211.192,Firm,"failure to adequately investigate microbial contamination, complaints, and recurring lot code defects",Firm,0.550160804004772,0.21409296607474204,0.23574622992048597,0.550160804004772
+WL2021-05,V4,211.68(b),Firm,	inadequate computerized system controls and data integrity safeguards for microbiological and analytical data,System,0.23874154671596154,0.18581776096724234,0.5754406923167961,0.5754406923167961
+WL2022-01,V1,211.22,Firm,"inadequate quality unit oversight of CGMP documentation, computerized systems, laboratory investigations, and data integrity",Firm,0.48350293090650254,0.19740344792872774,0.31909362116476964,0.48350293090650254
+WL2022-01,V2,211.194(a),Firm,incomplete laboratory records and inaccurate environmental monitoring and raw data documentation,System,0.2834258246432535,0.23717562930265332,0.4793985460540932,0.4793985460540932
+WL2022-01,V3,211.160(a),Firm,inadequate chromatographic integration controls and laboratory data review procedures,System,0.3870147849226377,0.21628942821108427,0.39669578686627804,0.39669578686627804
+WL2022-01,V4,211.100(a),Firm,inadequate process validation and failure to evaluate intra-batch and inter-batch variability,Firm,0.4902911903608412,0.2379106560581938,0.27179815358096493,0.4902911903608412
+WL2022-01,V5,211.165(e),Firm,failure to validate or verify analytical test methods for raw materials and drug products,Firm,0.49053664706400557,0.23734040845142607,0.2721229444845684,0.49053664706400557
+WL2022-02,V1,211.192,Firm,failure to adequately investigate OOS viscosity and specific gravity results,Firm,0.4505524726484286,0.312534211589012,0.23691331576255942,0.4505524726484286
+WL2022-02,V2,211.166(a),Firm,inadequate stability testing program and lack of long-term stability data,Firm,0.5570773367643724,0.18209779542546992,0.2608248678101576,0.5570773367643724
+WL2022-02,V3,211.100(a),Firm,inadequate process validation and lack of ongoing process monitoring for OTC drug products,Firm,0.4015570178124836,0.20482494851069113,0.39361803367682524,0.4015570178124836
+WL2022-02,V4,211.22,Firm,"inadequate quality unit oversight of annual product review, complaint handling, and batch release review",Firm,0.5571601889091726,0.20960913227076836,0.2332306788200591,0.5571601889091726
+WL2022-03,V1,211.22,Firm,"inadequate quality unit oversight of production controls, formulation, cleaning, batch records, release testing, investigations, and lot control",Firm,0.5539282137578426,0.22301353615655167,0.22305825008560567,0.5539282137578426
+WL2022-03,V2,"211.84(d)(1),(2)",Firm,"failure to test incoming components and qualify supplier COA reliability, including component water control",Firm,0.48147072873610075,0.2071198899815998,0.3114093812822996,0.48147072873610075
+WL2022-03,V3,211.137(a),Firm,failure to support expiration dating with appropriate stability testing,Firm,0.4984759126923216,0.2495202429740597,0.2520038443336185,0.4984759126923216
+WL2022-04,V1,211.42(c),Firm,inadequate separation of drug and industrial chemical manufacturing,Firm,0.460791809291977,0.19747935265846678,0.34172883804955617,0.460791809291977
+WL2022-04,V2,211.67(a),Firm,inadequate equipment maintenance and cleaning control,System,0.34516522171284714,0.2325635436078637,0.4222712346792892,0.4222712346792892
+WL2022-04,V3,"211.100(a),(b)",Firm,inadequate water system validation and monitoring,System,0.2658788175741541,0.18297122202159463,0.5511499604042512,0.5511499604042512
+WL2022-04,V4,"211.84(d)(1),(2)",Firm,inadequate incoming component testing and supplier qualification,Firm,0.4109808334412204,0.24691211800978508,0.3421070485489946,0.4109808334412204
+WL2022-04,V5,211.22,Firm,inadequate quality unit oversight and finished product release control,Firm,0.5688994678420998,0.19661750819539833,0.23448302396250198,0.5688994678420998
+WL2022-05,V1,"211.84(d)(1),(2)",Firm,failure to perform identity testing of incoming components and qualify supplier COA reliability,Firm,0.4090047093104837,0.3286731877230054,0.26232210296651093,0.4090047093104837
+WL2022-05,V2,211.165(a),Firm,"failure to perform finished product identity, strength, impurity, and microbial testing prior to batch release",Firm,0.41493203257315125,0.35434594969398564,0.23072201773286316,0.41493203257315125
+WL2022-05,V3,211.22,Firm,"inadequate quality unit oversight of investigations, CAPA, supplier qualification, equipment cleaning, and release testing",Firm,0.4762871938698475,0.21167461278073604,0.31203819334941635,0.4762871938698475
+WL2023-01,V1,211.67(b),Firm,inadequate equipment cleaning procedures and lack of cleaning validation for shared manufacturing equipment,System,0.3795859030367972,0.2251987377936944,0.3952153591695085,0.3952153591695085
+WL2023-01,V2,211.192,Firm,failure to adequately investigate and document out-of-specification (OOS) results,Firm,0.44440646165300224,0.22818453978392547,0.32740899856307226,0.44440646165300224
+WL2023-01,V3,"211.84(d)(1),(2)",Firm,failure to perform identity testing of incoming components and qualify supplier COA reliability,Firm,0.4090047093104837,0.3286731877230054,0.26232210296651093,0.4090047093104837
+WL2023-01,V4,211.22,Firm,"inadequate quality unit oversight of manufacturing records, validation, and water system control",Firm,0.4626422593633549,0.16889524775503373,0.3684624928816113,0.4626422593633549
+WL2023-02,V1,211.67(a),Firm,inadequate equipment cleaning and cross-contamination control,System,0.34516522171284714,0.2325635436078637,0.4222712346792892,0.4222712346792892
+WL2023-02,V2,211.192,Firm,inadequate investigation of discrepancies and batch record deficiencies,Firm,0.4219789581199193,0.30532092969764296,0.27270011218243784,0.4219789581199193
+WL2023-03,V1,"211.22(a),(d)",Firm,inadequate quality unit authority and quality system oversight,Firm,0.5511666148892367,0.1962268271784966,0.25260655793226666,0.5511666148892367
+WL2023-03,V2,211.84(d)(1),Firm,failure to perform adequate identity testing of incoming components,Firm,0.4443341695813186,0.30803510633685477,0.24763072408182663,0.4443341695813186
+WL2023-03,V3,211.100(a),Firm,inadequate process validation and manufacturing process control,System,0.3899707897669466,0.20598550017145245,0.40404371006160106,0.40404371006160106
+WL2023-04,V1,211.42(c),Firm,inadequate facility separation and use of shared equipment with non-pharmaceutical products,System,0.34444721763877484,0.16503931269477676,0.49051346966644827,0.49051346966644827
+WL2023-04,V2,"211.165(a),(b)",Firm,failure to perform finished product potency and microbiological testing prior to release,Firm,0.44137859711122224,0.3184883770259588,0.240133025862819,0.44137859711122224
+WL2023-04,V3,"211.84(d)(1),(2)",Firm,failure to perform identity testing of incoming components and qualify supplier COA reliability,Firm,0.4090047093104837,0.3286731877230054,0.26232210296651093,0.4090047093104837
+WL2023-05,V1,211.100(a),Firm,inadequate process validation and lack of equipment qualification for OTC sunscreen manufacturing,System,0.374189968474037,0.1738978066244223,0.4519122249015408,0.4519122249015408
+WL2023-05,V2,211.63,Firm,inadequate water system design and control for component water used in drug manufacturing,System,0.2744379963257797,0.2037643224229745,0.5217976812512458,0.5217976812512458
+WL2023-05,V3,211.22,Firm,"inadequate quality unit oversight of CGMP records, documentation controls, and data integrity",Firm,0.47462312030897236,0.19144738837952321,0.3339294913115044,0.47462312030897236
+WL2023-05,V4,211.165(b),Firm,failure to perform adequate microbiological release testing and growth promotion testing,Firm,0.44834985469677235,0.29690949057607674,0.25474065472715096,0.44834985469677235
+WL2023-05,V5,211.166(a),Firm,inadequate stability testing program and lack of long-term stability data in marketed container-closure system,Firm,0.4859191302588486,0.1852547801712859,0.3288260895698655,0.4859191302588486
+WL2024-01,V1,211.67(b),Firm,inadequate equipment cleaning procedures and cross-contamination control in non-dedicated manufacturing equipment,System,0.3225141681737404,0.20701627815802376,0.47046955366823584,0.47046955366823584
+WL2024-01,V2,211.58,Firm,failure to maintain manufacturing buildings in a good state of repair and protect against contamination,Firm,0.4540745579974204,0.20598422797194343,0.3399412140306361,0.4540745579974204
+WL2024-01,V3,211.68(a),Firm,inadequate inspection and preventive maintenance program for critical air handling equipment,System,0.38506542930974014,0.19324222778213754,0.4216923429081223,0.4216923429081223
+WL2024-02,V1,211.194(a),Firm,incomplete laboratory records and fabrication of analytical data,System,0.31044489330532377,0.24610824538635576,0.44344686130832056,0.44344686130832056
+WL2024-02,V2,211.68(b),Firm,inadequate access controls and electronic data integrity safeguards in laboratory computer systems,System,0.27774431233210667,0.2784550092793001,0.44380067838859316,0.44380067838859316
+WL2024-02,V3,211.22(a),Firm,inadequate quality unit authority and oversight of CGMP documentation and testing records,Firm,0.5507359879723932,0.2071385753607904,0.24212543666681643,0.5507359879723932
+WL2024-03,V1,211.192,Firm,inadequate investigation of recurring product quality complaints,Firm,0.5446421306976704,0.1977873260188946,0.25757054328343504,0.5446421306976704
+WL2024-03,V2,211.22,Firm,inadequate quality unit oversight and failure to escalate reportable product defects,Firm,0.6243899917448457,0.1734066969742384,0.20220331128091595,0.6243899917448457
+WL2024-04,V1,211.192,Firm,inadequate investigation of out-of-specification (OOS) results and manufacturing deviations,Firm,0.42590624865557625,0.21672619554335293,0.3573675558010707,0.42590624865557625
+WL2024-04,V2,"211.67(a),(b)",Firm,"inadequate equipment cleaning, maintenance, and sanitation controls",System,0.2981600375545544,0.2524671456262725,0.4493728168191731,0.4493728168191731
+WL2024-04,V3,211.22(d),Firm,inadequate quality unit procedures and quality system controls,Firm,0.5837042319566149,0.18276470423996477,0.23353106380342026,0.5837042319566149
+WL2024-05,V1,211.165(a),Firm,failure to perform identity and strength testing prior to drug product release,Firm,0.41112338989526426,0.34793135306069745,0.2409452570440382,0.41112338989526426
+WL2024-05,V2,211.137(a),Firm,lack of stability testing to support labeled expiration date,Firm,0.4780234213009635,0.27964953242543245,0.24232704627360402,0.4780234213009635
+WL2024-05,V3,211.22,Firm,inadequate quality unit oversight and quality system procedures,Firm,0.5837042319566149,0.18276470423996477,0.23353106380342026,0.5837042319566149
+WL2025-01,V1,211.165(b),Firm,failure to perform adequate batch-specific microbiological release testing and supported expiry-related quality evaluation,Firm,0.5249067856512788,0.2632861579210151,0.2118070564277062,0.5249067856512788
+WL2025-01,V2,211.22(d),Firm,"inadequate quality unit procedures, CGMP document control, and data integrity oversight",Firm,0.5300914664057993,0.1780202281904475,0.2918883054037531,0.5300914664057993
+WL2025-02,V1,211.194(a),Firm,incomplete laboratory records and missing original analytical data,System,0.2668293649185598,0.27604636624633694,0.45712426883510315,0.45712426883510315
+WL2025-02,V2,211.160(b),Firm,inadequate microbiological laboratory controls and test method verification,Individual,0.3526012342179324,0.36174381047704296,0.28565495530502466,0.36174381047704296
+WL2025-02,V3,211.166(a),Firm,inadequate stability testing program and expiry justification,Firm,0.5465206834595686,0.21935324558233063,0.23412607095810078,0.5465206834595686
+WL2025-03,V1,211.113(b); 211.42(c)(10),Firm,inadequate aseptic processing controls and facility design for sterile drug manufacturing,Firm,0.385955873476836,0.2354711082536819,0.3785730182694821,0.385955873476836
+WL2025-03,V2,211.63; 211.100(a); 211.67(a),Firm,"inadequate equipment design, process validation, and cleaning validation controls",System,0.2884912058551934,0.23502438137194442,0.4764844127728622,0.4764844127728622
+WL2025-03,V3,211.165(a); 211.165(b); 211.167(a),Firm,failure to perform adequate batch release and sterility testing,Firm,0.48063654751047297,0.28883091093656027,0.23053254155296668,0.48063654751047297
+WL2025-04,V1,211.192,Firm,inadequate investigation of recurring product quality complaints and failures,Firm,0.5446421306976704,0.1977873260188946,0.25757054328343504,0.5446421306976704
+WL2025-04,V2,211.67(a),Firm,inadequate equipment cleaning and maintenance resulting in cross-contamination risk,System,0.26344151810862443,0.2702003705217272,0.4663581113696484,0.4663581113696484
+WL2025-04,V3,211.67(b),Firm,inadequate cleaning validation and verification program for shared equipment,System,0.3383181509347862,0.2981912965651827,0.36349055250003104,0.36349055250003104
+WL2025-05,V1,211.42(c)(10),Firm,inadequate aseptic processing area controls and contamination prevention systems,Firm,0.485915606285671,0.2002687021095623,0.3138156916047667,0.485915606285671
+WL2025-05,V2,211.113(b),Firm,inadequate validation and control of aseptic decontamination processes,Firm,0.5164991937738512,0.1940412165971139,0.2894595896290348,0.5164991937738512
